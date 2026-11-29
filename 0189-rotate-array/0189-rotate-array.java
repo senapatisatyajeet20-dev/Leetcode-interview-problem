@@ -5,8 +5,8 @@ class Solution {
             nums[start] = nums[end];
             nums[end] = temp;
         
-            start = start +1;
-            end = end - 1;
+            start += 1  ;
+            end -= 1 ;
         }
     }
     public void rotate(int[] nums, int k) {
@@ -15,8 +15,8 @@ class Solution {
             return;
         }
         k=k%n;
-        rev(nums , 0, nums.length -1);
+        rev(nums , 0, n-1);
         rev(nums , 0, k-1);
-        rev(nums , k , nums.length -1);
+        rev(nums , k , n-1);
     }
 }
