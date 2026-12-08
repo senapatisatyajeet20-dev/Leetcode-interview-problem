@@ -10,11 +10,13 @@
 | [0136-single-number](https://github.com/senapatisatyajeet20-dev/Leetcode-interview-problem/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/senapatisatyajeet20-dev/Leetcode-interview-problem/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/senapatisatyajeet20-dev/Leetcode-interview-problem/tree/master/0217-contains-duplicate) |
+| [0349-intersection-of-two-arrays](https://github.com/senapatisatyajeet20-dev/Leetcode-interview-problem/tree/master/0349-intersection-of-two-arrays) |
 ## Two Pointers
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/senapatisatyajeet20-dev/Leetcode-interview-problem/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/senapatisatyajeet20-dev/Leetcode-interview-problem/tree/master/0189-rotate-array) |
+| [0349-intersection-of-two-arrays](https://github.com/senapatisatyajeet20-dev/Leetcode-interview-problem/tree/master/0349-intersection-of-two-arrays) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -38,8 +40,14 @@
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/senapatisatyajeet20-dev/Leetcode-interview-problem/tree/master/0217-contains-duplicate) |
+| [0349-intersection-of-two-arrays](https://github.com/senapatisatyajeet20-dev/Leetcode-interview-problem/tree/master/0349-intersection-of-two-arrays) |
 ## Sorting
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/senapatisatyajeet20-dev/Leetcode-interview-problem/tree/master/0217-contains-duplicate) |
+| [0349-intersection-of-two-arrays](https://github.com/senapatisatyajeet20-dev/Leetcode-interview-problem/tree/master/0349-intersection-of-two-arrays) |
+## Binary Search
+|  |
+| ------- |
+| [0349-intersection-of-two-arrays](https://github.com/senapatisatyajeet20-dev/Leetcode-interview-problem/tree/master/0349-intersection-of-two-arrays) |
 <!---LeetCode Topics End-->
